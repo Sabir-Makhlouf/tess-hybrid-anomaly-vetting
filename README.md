@@ -52,10 +52,3 @@ tess-hybrid-anomaly-vetting/
     ├── references.csl.json
     └── references.ris
 ```
-
-## GitHub → Zenodo Automatic Archiving
-
-1. Push the contents of this folder to `https://github.com/Sabir-Makhlouf/tess-hybrid-anomaly-vetting`.
-2. In Zenodo (`Settings → GitHub`), flip the switch **ON** for this repository.
-3. On GitHub, click **Releases → Create a new release** (tag `v1.0.0`).
-4. Zenodo automatically reads `.zenodo.json`, archives the exact snapshot, and mints a permanent DOI.
