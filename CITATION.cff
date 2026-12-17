@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "TESS Hybrid Anomaly Discovery and Multi-Sector Pixel-Level Vetting Pipeline (v3)"
+message: "If you use this code, trained model, or variable-star catalogs, please cite this work."
+type: software
+authors:
+  - family-names: Makhlouf
+    given-names: Sabir
+    affiliation: "LMSSEF Laboratory, Department of Material Sciences, Larbi Ben M'hidi University, Oum El Bouaghi, Algeria"
+    email: "sabir.makhlouf@univ-annaba.dz"
+repository-code: "https://github.com/Sabir-Makhlouf/tess-hybrid-anomaly-vetting"
+license: MIT
+keywords:
+  - TESS
+  - astronomy
+  - variable stars
+  - stellar flares
+  - anomaly detection
+  - deep learning
+  - autoencoder
+  - pixel vetting

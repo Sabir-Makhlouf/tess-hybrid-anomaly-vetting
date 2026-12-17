@@ -1,0 +1,22 @@
+{
+  "primary_sector": 41,
+  "total_clean_stars_analyzed": 3000,
+  "top_k_crossmatched": 150,
+  "vsx_queries_succeeded": 147,
+  "known_variables_recovered": 51,
+  "known_breakdown": {
+    "in_simbad_var": 21,
+    "in_vsx": 51,
+    "in_gaia_vari": 43
+  },
+  "verified_novel_candidates": 99,
+  "multisector_confirmed_periodic": 19,
+  "multisector_confirmed_flare_stars": 3,
+  "multisector_active_in_s2": 5,
+  "gold_novel_discoveries_on_target": 13,
+  "pixel_vet_counts": {
+    "ON_TARGET_CONFIRMED": 17,
+    "OFF_TARGET_BLEND": 7,
+    "MARGINAL_CHECK": 5
+  }
+}
